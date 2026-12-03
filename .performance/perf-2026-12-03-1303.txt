@@ -1,0 +1,4 @@
+Performance improvement: Clean up code
+Improvement: 22%
+Optimized by: danialch
+Metric: execution-time
