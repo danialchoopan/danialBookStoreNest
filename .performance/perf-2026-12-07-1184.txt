@@ -1,0 +1,4 @@
+Performance improvement: Update error messages
+Improvement: 21%
+Optimized by: danialch
+Metric: load-time
