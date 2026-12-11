@@ -1,0 +1,5 @@
+Test suite updated
+Tests passed: 117
+Coverage: 99%
+Author: danialch
+Test type: integration
