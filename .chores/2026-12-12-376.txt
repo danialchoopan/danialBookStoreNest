@@ -1,0 +1,4 @@
+chore: Improve logging
+Completed at: 18:10:05
+User: danialch
+Status: completed
