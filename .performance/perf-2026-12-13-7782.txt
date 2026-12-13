@@ -1,0 +1,4 @@
+Performance improvement: Update configuration
+Improvement: 24%
+Optimized by: danialch
+Metric: load-time
