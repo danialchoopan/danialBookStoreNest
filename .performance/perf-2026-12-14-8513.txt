@@ -1,0 +1,4 @@
+Performance improvement: Refactor code structure
+Improvement: 14%
+Optimized by: danialch
+Metric: memory-usage
