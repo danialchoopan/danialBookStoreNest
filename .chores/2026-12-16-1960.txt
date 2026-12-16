@@ -1,0 +1,4 @@
+chore: Add error handling
+Completed at: 09:35:27
+User: danialch
+Status: completed
