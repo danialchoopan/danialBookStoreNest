@@ -1,0 +1,4 @@
+chore: Improve logging
+Completed at: 01:31:21
+User: danialch
+Status: in-progress
