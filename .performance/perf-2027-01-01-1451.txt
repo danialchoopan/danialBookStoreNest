@@ -1,0 +1,4 @@
+Performance improvement: Fix minor bugs
+Improvement: 6%
+Optimized by: danialch
+Metric: load-time
